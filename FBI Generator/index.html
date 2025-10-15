@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Viral JSON Generators</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="header">
+    <h1>Viral JSON Generators</h1>
+    <p class="tagline">Make weird, funny, and spooky JSONs — perfect for TikTok clips 🎬</p>
+  </header>
+
+  <main class="container">
+    <aside class="controls">
+      <label for="username">Enter a name (optional)</label>
+      <input id="username" placeholder="e.g. alex_99 or emoji ❤️" />
+
+      <label for="generator">Choose generator</label>
+      <select id="generator">
+        <option value="fbi">FBI File</option>
+        <option value="personality">Personality Profile</option>
+        <option value="love">Love Life Report</option>
+        <option value="zombie">Zombie Survival File</option>
+        <option value="power">Weird Superpower</option>
+      </select>
+
+      <button id="generateBtn" class="btn primary">Generate JSON</button>
+      <button id="downloadBtn" class="btn" disabled>Download .json</button>
+      <button id="copyBtn" class="btn" disabled>Copy JSON</button>
+      <button id="randomizeBtn" class="btn">Surprise Me</button>
+
+      <div class="tips">
+        <strong>TikTok Tip:</strong> Record your face + screen; react to the output. Call-to-action: "Link in bio to generate yours!"
+      </div>
+    </aside>
+
+    <section class="output">
+      <div class="label-row">
+        <h2>Output</h2>
+        <small id="status">Ready</small>
+      </div>
+      <pre id="jsonOutput" class="json">{"hint":"click generate"}</pre>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <small>Built for viral content. Respect privacy — do not collect sensitive data.</small>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
